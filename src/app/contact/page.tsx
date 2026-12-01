@@ -5,7 +5,7 @@ import { profile } from '@/data/profile';
 
 export const metadata: Metadata = {
   title: 'Contact',
-  description: `Contact ${profile.name} about Japan lead frontend roles.`,
+  description: `Contact ${profile.name} about Japan 2027 engineering lead / lead frontend roles.`,
   alternates: { canonical: '/contact' },
 };
 

@@ -56,7 +56,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(profile.siteUrl),
   title: {
-    default: `${profile.name} — Lead Frontend · Japan`,
+    default: `${profile.name} — Engineering Lead · Japan 2027`,
     template: `%s · ${profile.name}`,
   },
   description: `${profile.headline} Design-trained TypeScript lead for Tokyo product teams.`,
@@ -66,8 +66,9 @@ export const metadata: Metadata = {
   publisher: profile.name,
   category: 'technology',
   keywords: [
+    'Engineering Lead',
     'Lead Frontend Engineer',
-    'Japan',
+    'Japan 2027',
     'Tokyo',
     'Vue 3',
     'TypeScript',

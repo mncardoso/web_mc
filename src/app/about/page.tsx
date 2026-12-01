@@ -4,7 +4,7 @@ import { AboutView } from '@/components/pages/AboutView';
 
 export const metadata: Metadata = {
   title: 'About',
-  description: 'Lead frontend engineer relocating to Japan.',
+  description: 'Engineering lead / lead frontend relocating to Japan in 2027.',
   alternates: { canonical: '/about' },
 };
 

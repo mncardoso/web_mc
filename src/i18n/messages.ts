@@ -23,30 +23,31 @@ const en = {
     themeDark: 'Dark mode',
   },
   home: {
-    relocation: 'Open to Japan · Visa sponsorship required',
-    title: 'Lead Frontend Engineer',
-    headline: 'Relocating to Japan. Looking for a lead frontend seat.',
+    relocation: 'Japan 2027 · Visa sponsorship required',
+    title: 'Engineering Lead / Lead Frontend',
+    headline: 'Relocating to Japan in 2027. Looking for an engineering lead / lead frontend seat.',
     pitch:
-      'I lead product UI end to end — architecture, delivery, and the people who ship it. Design-trained, TypeScript-fluent, ready for Tokyo.',
+      'I lead product UI end to end — architecture, delivery, hiring, and the people who ship it. Design-trained, TypeScript-fluent, ready for Tokyo.',
     featuredEyebrow: 'Selected work',
     featuredTitle: 'Recent proof',
   },
   about: {
     eyebrow: 'About',
-    title: 'Lead frontend · relocating to Japan',
+    title: 'Engineering lead · Japan 2027',
     paragraphs: [
-      'I am a lead frontend engineer with a design career behind me. That mix shows up in how products feel and in how teams ship: clear interfaces, solid TypeScript, and standards that hold under pressure.',
-      'At Securecell I lead the bioreactor product UI — dense, high-stakes interfaces for cell cultivation — while managing three engineers and facilitating a 13-person cross-functional team as Scrum Master.',
+      'I am an engineering lead / lead frontend with a design career behind me. That mix shows up in how products feel and in how teams ship: clear interfaces, solid TypeScript, and standards that hold under pressure.',
+      'At Securecell I operate as Software Lead + Scrum Master on the WALL-E bioreactor product UI — dense, high-stakes interfaces for cell cultivation — while line-managing two frontend engineers, running FE hiring, and facilitating a 13-person software team.',
     ],
     japanTitle: 'Japan move',
     japanIntro:
-      'Preparing to live and work in Japan — English-friendly product teams, visa sponsorship, Tokyo first.',
+      'Target move 2027 — English-friendly product teams, employer visa sponsorship, Tokyo first.',
     japanFacts: [
-      { label: 'Target role', value: 'Lead Frontend / Eng Lead' },
+      { label: 'Target role', value: 'Eng Lead / Lead Frontend' },
       { label: 'City', value: 'Tokyo preferred · Osaka OK' },
       { label: 'Visa', value: 'Sponsorship required' },
       { label: 'Notice', value: '1–2 months' },
-      { label: 'Japanese', value: 'N4 target · Dec 2026' },
+      { label: 'Target start', value: '2027' },
+      { label: 'Japanese', value: '~N5 · no JLPT yet' },
       { label: 'Work language', value: 'English native' },
     ],
     experienceTitle: 'Experience',
@@ -55,9 +56,9 @@ const en = {
   },
   contact: {
     eyebrow: 'Contact',
-    title: 'Let’s talk Japan roles',
+    title: 'Let’s talk Japan 2027 roles',
     lede:
-      'Hiring for lead frontend or eng lead in Tokyo or Osaka? Email is fastest. Employer sponsorship required. Available in 1–2 months.',
+      'Hiring for engineering lead or lead frontend in Tokyo or Osaka? Email is fastest. Employer sponsorship required. Available in 1–2 months. Target relocation 2027.',
   },
   work: {
     eyebrow: 'Work',
@@ -126,30 +127,31 @@ const ja = {
     themeDark: 'ダークモード',
   },
   home: {
-    relocation: '日本での就業希望 · 就労ビザ要スポンサー',
-    title: 'リードフロントエンドエンジニア',
-    headline: '日本へ移住予定。リードフロントエンドの席を探しています。',
+    relocation: '2027年日本就業希望 · 就労ビザ要スポンサー',
+    title: 'エンジニアリングリード / リードフロントエンド',
+    headline: '2027年に日本へ移住予定。エンジニアリングリード／リードフロントエンドの席を探しています。',
     pitch:
-      'プロダクトUIを設計からデリバリー、チームまで一気通貫でリードします。デザイン出身、TypeScriptに強く、東京での就業に向けて準備中です。',
+      'プロダクトUIを設計からデリバリー、採用、チームまで一気通貫でリードします。デザイン出身、TypeScriptに強く、東京での就業に向けて準備中です。',
     featuredEyebrow: 'セレクトワーク',
     featuredTitle: '最近の実績',
   },
   about: {
     eyebrow: 'プロフィール',
-    title: 'リードフロントエンド · 日本移住希望',
+    title: 'エンジニアリングリード · 2027年日本移住',
     paragraphs: [
-      'リードフロントエンドエンジニアで、その前はデザインのキャリアがあります。プロダクトの手触りと、チームの出し方の両方にその経験が出ます。明快なUI、堅実なTypeScript、プレッシャー下でも崩さない基準。',
-      'Securecellでは細胞培養向けバイオリアクター製品UIをリードし、エンジニア3名をマネジメント、13名のクロスファンクショナルチームでスクラムマスターも務めています。',
+      'エンジニアリングリード／リードフロントエンドで、その前はデザインのキャリアがあります。プロダクトの手触りと、チームの出し方の両方にその経験が出ます。明快なUI、堅実なTypeScript、プレッシャー下でも崩さない基準。',
+      'SecurecellではWALL-Eバイオリアクター製品でSoftware Lead＋スクラムマスターとして動いています。直属FE2名のライン管理、FE採用、13名ソフトウェアチームのファシリテーションを担っています。',
     ],
     japanTitle: '日本への移住',
     japanIntro:
-      '日本での生活と就業に向けて準備中です。英語で動けるプロダクトチーム、就労ビザスポンサー、東京優先。',
+      '2027年の転居を目標。英語で動けるプロダクトチーム、就労ビザスポンサー、東京優先。',
     japanFacts: [
-      { label: '希望ポジション', value: 'リードフロントエンド / Eng Lead' },
+      { label: '希望ポジション', value: 'Eng Lead / リードFE' },
       { label: '勤務地', value: '東京優先 · 大阪可' },
       { label: 'ビザ', value: '企業スポンサー必須' },
       { label: '入社可能', value: '1〜2ヶ月' },
-      { label: '日本語', value: 'N4目標 · 2026年12月' },
+      { label: '目標時期', value: '2027年' },
+      { label: '日本語', value: 'N5相当 · 未受験' },
       { label: '開発言語', value: '英語（ネイティブ）' },
     ],
     experienceTitle: '経歴',
@@ -158,9 +160,9 @@ const ja = {
   },
   contact: {
     eyebrow: '連絡先',
-    title: '日本でのポジションについて話しましょう',
+    title: '2027年の日本ポジションについて話しましょう',
     lede:
-      '東京・大阪でリードフロントエンド / エンジニアリングリードを募集中ですか？メールが一番早いです。就労ビザスポンサー必須。入社可能時期は1〜2ヶ月です。',
+      '東京・大阪でエンジニアリングリード / リードフロントエンドを募集中ですか？メールが一番早いです。就労ビザスポンサー必須。入社可能時期は1〜2ヶ月。転居目標は2027年です。',
   },
   work: {
     eyebrow: '実績',

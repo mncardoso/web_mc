@@ -35,12 +35,12 @@ export const projects: Project[] = [
     hook: 'Bioreactor product UI — dense data, high trust, ~80% test coverage.',
     story: [
       'Securecell builds an all-in-one bioreactor for cell cultivation. Operators need interfaces that stay clear when the process gets complex: configuration, monitoring, and decision support.',
-      'I lead the frontend — architecture, delivery standards, and the people side (Scrum Master for 13, line manager for 3). The brief is reliable interaction under real lab constraints.',
+      'I lead the frontend as Software Lead — architecture, delivery standards, hiring, and the people side (Scrum Master for 13, line manager for 2). The brief is reliable interaction under real lab constraints.',
     ],
     outcomes: [
       '~80% automated coverage on the device UI',
-      'Promoted to Lead with 3 direct reports',
-      'Facilitating a 13-person cross-functional team',
+      'FE hiring funnel 37 → 12 → 8 → hire; 2 direct reports',
+      'Scrum Master for a 13-person software team',
     ],
     stack: ['Vue 3', 'TypeScript', 'Pinia', 'Quasar', 'Vitest'],
     featured: true,

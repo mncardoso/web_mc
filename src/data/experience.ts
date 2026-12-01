@@ -19,13 +19,13 @@ export const experience: ExperienceItem[] = [
     location: 'Lisbon',
     period: 'Dec 2024 – Present',
     progression:
-      'Frontend Developer → Scrum Master → Lead FE + 3 reports',
+      'Frontend Developer → Scrum Master → Lead FE · Software Lead + 2 directs',
     summary:
-      'Lead frontend for an all-in-one bioreactor — dashboards, configuration, and data-driven UI for bioprocess teams.',
+      'Software Lead + Scrum Master on WALL-E — all-in-one bioreactor dashboards, configuration, and data-driven UI for bioprocess teams.',
     bullets: [
-      'Promoted to Lead with 3 direct reports',
+      'Line-manage 2 FE engineers; ran hiring funnel 37 → 12 → 8 → hire',
       '~80% automated coverage on the device UI (Vitest)',
-      'Scrum Master for a 13-person cross-functional team',
+      'Scrum Master for a 13-person software team · PI planning',
     ],
     stack: ['Vue 3', 'TypeScript', 'Pinia', 'Quasar', 'Vitest'],
   },
